@@ -1,4 +1,4 @@
-After you have imported your project successfully, go to the java files and edit `HomeActivity.kt`, which is located at `app/src/main/kotlin/your.package.name/apps/frames/sample/`
+After you have imported your project successfully, go to the java files and edit `HomeActivity.kt`, which is located at `app/src/main/kotlin/your.package.name/apps/kuper/sample/`
 
 ## You will find these lines there:
 ```kotlin
