@@ -44,7 +44,6 @@ Frames (Wallpaper library used in Kuper) allows you to use other keywords for co
 |    **Tag**    |           **Possible keywords**               |
 |:-------------:|:---------------------------------------------:|
 | Thumbnail url | `thumbnail`, `thumbUrl`, `thumb`, `url-thumb` |
-|  Collections  |    `collections`, `categories`, `category`    |
 |   Dimensions  |           `dimensions`, `dimension`           |
 
 
