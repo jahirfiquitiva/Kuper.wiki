@@ -1,7 +1,3 @@
-If you plan to add Zooper widgets to your icon pack, this is what you have to do:
-
-# Adding the assets
-
 Zooper widgets require a set of files that go into 4 folders: `bitmaps`, `fonts`, `iconsets`, `templates`
 
 Those 4 folders are inside `src/main/assets`.
@@ -34,7 +30,7 @@ Go to your project's AndroidManifest.xml, and search for the lines:
 
 # Modifying Zooper pack info.
 Go to `res/values/kuper_configs.xml` and edit whatever you want.
-I think the comments and names make the things self-explanatory, so it will be easy to do by yourself.
+I think the comments and names make the things self-explanatory, so it will be easy to do by yourself. [This page](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-kuper_configs.xml) explains it in full details though.
 
 # Important for paid apps
 Play encrypts paid apps, and that messes with the provider and Zooper.
