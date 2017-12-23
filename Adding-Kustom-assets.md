@@ -26,7 +26,7 @@ Go to your project's AndroidManifest.xml, and search for the lines:
 		* If you're not going to provide one of the options, remove its respective line.
         <provider
                 android:name="org.kustom.api.Provider"
-                android:authorities="${applicationId}.kustomprovider"
+                android:authorities="${applicationId}.kustom.provider"
                 android:exported="true"
                 tools:ignore="ExportedContentProvider">
             <intent-filter>
