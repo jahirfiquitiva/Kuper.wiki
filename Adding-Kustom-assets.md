@@ -1,6 +1,6 @@
 # Adding the assets
 
-Kustom require a set of files that go into 3 folders, depending on the asset: `komponents`, `wallpapers`, `widgets`.
+Kustom require a set of files that go into 4 folders, depending on the asset: `komponents`, `wallpapers`, `widgets`, `lockscreens`.
 
 Those 4 folders are inside `src/main/assets`.
 
