@@ -18,6 +18,14 @@ Continue reading just in case bigger changes are required ;)
 
 ------
 
+# v 1.0.6
+
+Update these files:
+- `app/build.gradle`
+- `app/proguard-rules.pro`
+
+Their content changed to fix some issues.
+
 # v 1.0.4
 
 Some things changed in `AndroidManifest.xml`. Apply those changes in your projects too. Check what changed [here](https://github.com/jahirfiquitiva/Kuper/commit/2edaaeed8c9aaba7dc066878166ae4e43521d684)
