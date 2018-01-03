@@ -18,7 +18,10 @@ Continue reading just in case bigger changes are required ;)
 
 ------
 
-# v 1.0.6
+### Release Notes:
+Whenever a new release is available **and** it requires extra changes for your setup, this is the section where they will be mentioned.
+
+#### v 1.0.6
 
 Update these files:
 - `app/build.gradle`
@@ -26,6 +29,6 @@ Update these files:
 
 Their content changed to fix some issues.
 
-# v 1.0.4
+#### v 1.0.4
 
 Some things changed in `AndroidManifest.xml`. Apply those changes in your projects too. Check what changed [here](https://github.com/jahirfiquitiva/Kuper/commit/2edaaeed8c9aaba7dc066878166ae4e43521d684)
