@@ -21,6 +21,10 @@ Continue reading just in case bigger changes are required ;)
 ### Release Notes:
 Whenever a new release is available **and** it requires extra changes for your setup, this is the section where they will be mentioned.
 
+#### v 1.0.8
+
+Basically just do what I did in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/b40e66dcbdd41f6871a128c4efade75f9498b657) 😅 
+
 #### v 1.0.6
 
 Update these files:
