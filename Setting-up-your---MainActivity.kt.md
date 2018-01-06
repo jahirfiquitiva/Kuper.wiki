@@ -2,13 +2,6 @@ After you have imported your project successfully, go to the java files and edit
 
 ## You will find these lines there:
 ```kotlin
-
-package jahirfiquitiva.apps.kuper.sample
-
-import android.os.Bundle
-import com.github.javiersantos.piracychecker.PiracyChecker
-import jahirfiquitiva.libs.kuper.ui.activities.KuperActivity
-
 class MainActivity:KuperActivity() {
     /**
      * These things here have the default values. You can delete the ones you don't want to change
