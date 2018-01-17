@@ -7,15 +7,15 @@
 4. Just so you know, the comment marks are these: `/*` and `*/` and `//`
 5. Do **NOT** sync gradle until you reach step 8. This is important.
 6. Check these lines and remove the comments in them:
-    - [#16](https://github.com/jahirfiquitiva/Frames/blob/sample/app/build.gradle#L16)
-    - [#60](https://github.com/jahirfiquitiva/Frames/blob/sample/app/build.gradle#L60)
-    - [#102](https://github.com/jahirfiquitiva/Frames/blob/master/app/build.gradle#L102)
+    - [#16](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/build.gradle#L16)
+    - [#44](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/build.gradle#L44)
+    - [#91](https://github.com/jahirfiquitiva/Kuper/blob/master/app/build.gradle#L91)
 
     **Careful!** When you remove lines, the lines numbers will change, but you can easily find them by the comment marks.
 
 7. Look for these keys and do as follows:
-    - `onesignal_app_id` at line [#62](https://github.com/jahirfiquitiva/Frames/blob/sample/app/build.gradle#L62). Put the key OneSignal gives to you.
-    - `onesignal_google_project_number` at line [#64](https://github.com/jahirfiquitiva/Frames/blob/sample/app/build.gradle#L64). Put the key Firebase gives to you.
+    - `onesignal_app_id` at line [#46](https://github.com/jahirfiquitiva/Frames/blob/sample/app/build.gradle#L46). Put the key OneSignal gives to you.
+    - `onesignal_google_project_number` at line [#48](https://github.com/jahirfiquitiva/Frames/blob/sample/app/build.gradle#L48). Put the key Firebase gives to you.
 8. *You can now sync gradle*
 
 9. Go to this file: `app/src/main/kotlin/your/package/name/NotificationService.kt` and remove the comment marks at lines `18` and `27`.
