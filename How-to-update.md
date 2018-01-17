@@ -25,7 +25,7 @@ Whenever a new release is available **and** it requires extra changes for your s
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
 #### v 1.1.0 and up:
-1. Many things in the project changed, but it's all for good. Please kindly [check my last commit](https://github.com/jahirfiquitiva/Frames/commit/5ce5639f176dffc7b31d9102a6d21ed2632f9c0e) and apply these changes to your project :)
+1. Many things in the project changed, but it's all for good. Please kindly [check my last commit](https://github.com/jahirfiquitiva/Kuper/commit/96e8cdfde809fc3795073eff8584f6c865fca741) and apply these changes to your project :)
 
 2. Firebase is *not* used for notifications anymore. Start using OneSignal which is easier to setup. [Tutorial available in wiki.](https://github.com/jahirfiquitiva/Kuper/wiki/Enabling-notifications)
 
