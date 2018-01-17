@@ -19,7 +19,7 @@ This list represents the step-to-step process to setup Frames. It's organized so
 13. [Optimize your wallpapers](https://github.com/jahirfiquitiva/Kuper/wiki/Optimize-your-wallpapers-for-faster-load)
 14. [Setting up the JSON file](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-your-json-file)
 15. [Setting up Muzei support](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-Muzei-support)
-16. [Adding Firebase support](https://github.com/jahirfiquitiva/Kuper/wiki/Adding-Firebase-support)
+16. [Enabling notifications](https://github.com/jahirfiquitiva/Kuper/wiki/Enabling-notifications)
 
 17. Publish your app! 😃 
 18. [Update to latest version](https://github.com/jahirfiquitiva/Kuper/wiki/How-to-update)
