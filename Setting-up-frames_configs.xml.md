@@ -8,18 +8,18 @@ Here is what the main part of the file looks like:
 ```xml
 <resources>
 
-    <!--    Notifications class name
-    -       Must be something similar to:
-    -       com.mypackage.name.FirebaseService
-    -->
-    <string name="notifications_class">jahirfiquitiva.apps.frames.sample.FirebaseService</string>
-
     <!--    Use old format?
     -       If you're coming from the previous Frames, then you will find this useful
     -       True means yes
     -       False means no
     -->
     <bool name="use_old_json_format">true</bool>
+
+    <!-- Do you want notifications to be enabled for all your users?
+    -       True means yes
+    -       False means no
+    -->
+    <bool name="notifications_enabled_by_default">true</bool>
 
     <!--    Configure your own Splash Screen style
     -       Only change the parent. Available Styles:
