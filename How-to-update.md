@@ -26,7 +26,7 @@ Check if you have done the required changes for the newest versions and do them 
 
 #### v 1.1.5:
 
-1. OneSignal plugin version is now explicitly defined due to some issues. Check the new `app/build.gradle` file [here](https://github.com/jahirfiquitiva/Frames/blob/sample/app/build.gradle#L19).
+1. OneSignal plugin version is now explicitly defined due to some issues. Check the new `app/build.gradle` file [here](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/build.gradle#L19).
 
 2. Notifications are enabled by default now, if you don't want them to be enabled you can easily set this config to `false` in `app/src/main/res/values/frames_configs.xml`:
 
