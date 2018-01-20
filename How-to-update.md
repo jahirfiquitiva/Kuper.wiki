@@ -24,6 +24,20 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 1.1.5:
+
+1. OneSignal plugin version is now explicitly defined due to some issues. Check the new `app/build.gradle` file [here](https://github.com/jahirfiquitiva/Frames/blob/sample/app/build.gradle#L19).
+
+2. Notifications are enabled by default now, if you don't want them to be enabled you can easily set this config to `false` in `app/src/main/res/values/frames_configs.xml`:
+
+```xml
+<!-- Do you want notifications to be enabled for all your users?
+-       True means yes
+-       False means no
+-->
+<bool name="notifications_enabled_by_default">true</bool>
+```
+
 #### v 1.1.0 and up:
 1. Many things in the project changed, but it's all for good. Please kindly [check my last commit](https://github.com/jahirfiquitiva/Kuper/commit/96e8cdfde809fc3795073eff8584f6c865fca741) and apply these changes to your project :)
 
