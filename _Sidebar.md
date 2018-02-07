@@ -2,7 +2,7 @@
 
 # Setup process
 
-This list represents the step-to-step process to setup Frames. It's organized so it's easier to follow. (Although you can do it in the order you want.)
+This list represents the step-to-step process to setup Kuper. It's organized so it's easier to follow. (Although you can do it in the order you want.)
 
 1. [First steps](https://github.com/jahirfiquitiva/Kuper/wiki/Importing-Project)
 2. [Setting `build.gradle` up](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-your-project----build.gradle)
