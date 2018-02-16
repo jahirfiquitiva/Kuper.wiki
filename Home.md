@@ -34,6 +34,7 @@ This list represents the step-to-step process to setup Kuper. It's organized so 
 14. [Setting up the JSON file](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-your-json-file)
 15. [Setting up Muzei support](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-Muzei-support)
 16. [Enabling notifications](https://github.com/jahirfiquitiva/Kuper/wiki/Enabling-notifications)
+17. [Update your app's changelog](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-app's-changelog)
 
-17. Publish your app! 😃 
-18. [Update to latest version](https://github.com/jahirfiquitiva/Kuper/wiki/How-to-update)
+18. Publish your app! 😃 
+19. [Update to latest version](https://github.com/jahirfiquitiva/Kuper/wiki/How-to-update)
