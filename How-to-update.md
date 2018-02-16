@@ -21,8 +21,15 @@ Continue reading just in case bigger changes are required ;)
 ### Release Notes:
 Whenever a new release is available **and** it requires extra changes for your setup, this is the section where they will be mentioned.
 
-
 Check if you have done the required changes for the newest versions and do them if you haven't.
+
+
+#### v 1.2.7:
+1. Update your build.gradle to match the new [`app/build.gradle` file](https://github.com/jahirfiquitiva/Frames/blob/sample/app/build.gradle)
+2. Update the proguard files:
+    * [`proguard-android-optimize.txt`](https://github.com/jahirfiquitiva/Frames/blob/sample/app/proguard-android-optimize.txt)
+    * [`proguard-rules.pro`](https://github.com/jahirfiquitiva/Frames/blob/sample/app/proguard-rules.pro)
+3. Changelog support has been added. Check how to set it up [here](https://github.com/jahirfiquitiva/Frames/wiki/Setting-app's-changelog).
 
 #### v 1.1.5:
 
