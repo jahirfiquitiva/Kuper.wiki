@@ -23,6 +23,8 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 1.3.1:
+Easy as doing the same changes in the files that this [commit](https://github.com/jahirfiquitiva/Kuper/commit/495df2cad0c17debf4d33d5d884a0c211e60fe78) shows. Basically just some minor version updates :wink:
 
 #### v 1.2.7:
 1. Update your build.gradle to match the new [`app/build.gradle` file](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/build.gradle)
