@@ -23,6 +23,9 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 1.3.8:
+Easy as doing the same changes in the files that this [commit](https://github.com/jahirfiquitiva/Kuper/commit/694da51c080262c1e9e534b9a295b6c278856afe) shows. :wink:
+
 #### v 1.3.6:
 Easy as doing the same changes in the files that this [commit](https://github.com/jahirfiquitiva/Kuper/commit/cea43ea8f922c34f27d17ba502c8e79e1adeeb90) shows. :wink:
 
