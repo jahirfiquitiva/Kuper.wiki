@@ -23,14 +23,17 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 1.4.2:
+Easy as doing the same changes in the files that this [commit](https://github.com/jahirfiquitiva/Kuper/commit/ffd1877c29697a4c6cb20f2c2eacae3c6dc2c2db) shows.
+
 #### v 1.3.8:
-Easy as doing the same changes in the files that this [commit](https://github.com/jahirfiquitiva/Kuper/commit/694da51c080262c1e9e534b9a295b6c278856afe) shows. :wink:
+Easy as doing the same changes in the files that this [commit](https://github.com/jahirfiquitiva/Kuper/commit/694da51c080262c1e9e534b9a295b6c278856afe) shows.
 
 #### v 1.3.6:
-Easy as doing the same changes in the files that this [commit](https://github.com/jahirfiquitiva/Kuper/commit/cea43ea8f922c34f27d17ba502c8e79e1adeeb90) shows. :wink:
+Easy as doing the same changes in the files that this [commit](https://github.com/jahirfiquitiva/Kuper/commit/cea43ea8f922c34f27d17ba502c8e79e1adeeb90) shows.
 
 #### v 1.3.1 ~ 1.3.3:
-Easy as doing the same changes in the files that this [commit](https://github.com/jahirfiquitiva/Kuper/commit/495df2cad0c17debf4d33d5d884a0c211e60fe78) shows. Basically just some minor version updates :wink:
+Easy as doing the same changes in the files that this [commit](https://github.com/jahirfiquitiva/Kuper/commit/495df2cad0c17debf4d33d5d884a0c211e60fe78) shows. Basically just some minor version updates.
 
 #### v 1.2.7:
 1. Update your build.gradle to match the new [`app/build.gradle` file](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/build.gradle)
