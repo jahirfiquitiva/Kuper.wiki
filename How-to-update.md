@@ -23,6 +23,9 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 1.4.4:
+Update the [`app/build.gradle`](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/build.gradle) and [`dependencies.gradle`](https://github.com/jahirfiquitiva/Kuper/blob/sample/dependencies.gradle) files.
+
 #### v 1.4.2:
 Easy as doing the same changes in the files that this [commit](https://github.com/jahirfiquitiva/Kuper/commit/ffd1877c29697a4c6cb20f2c2eacae3c6dc2c2db) shows.
 
