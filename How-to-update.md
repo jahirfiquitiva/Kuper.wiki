@@ -23,7 +23,7 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
-#### v 1.6.0:
+#### v 1.6 and newer:
 Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/cec6049787769e855d7e5a1a093a6566432f13b2).
 
 Then delete the folder `.idea/libraries/` and all `build` folders, and then restart Android Studio using the `Invalidate Caches and Restart` option.
