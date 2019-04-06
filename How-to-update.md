@@ -23,6 +23,9 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 1.6.3:
+Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/f6f508974f4d89443dae7f86d9754d10b2c4a38e)
+
 #### v 1.6 and newer:
 Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/cec6049787769e855d7e5a1a093a6566432f13b2).
 
