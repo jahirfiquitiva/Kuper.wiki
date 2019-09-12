@@ -23,6 +23,9 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 1.7.1:
+Add [this line](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/src/main/AndroidManifest.xml#L34) to the app's `AndroidManifest.xml`
+
 #### v 1.7.0:
 Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/cf33de8d8500e876727b0f5e3709d035be15cf1b)
 
