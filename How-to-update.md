@@ -2,16 +2,14 @@
 
 Updating is pretty easy. You just need to upgrade Frames library version.
 
-To do it, go to the `build.gradle` file inside `app` folder.
+To do it, go to the `buildSrc/src/main/java/Versions.kt` file.
 
 Then look for these lines:
-```gradle
-implementation('com.jahirfiquitiva:Kuper:{latest version}@aar') {
-    transitive = true
-}
+```kotlin
+const val frames = "x.x.x"
 ```
 
-Replace `{latest version}` with the last version code from [![JitPack](https://jitpack.io/v/com.jahirfiquitiva/Kuper.svg)](https://jitpack.io/#com.jahirfiquitiva/Kuper)
+Update the version code with the latest from [![JitPack](https://jitpack.io/v/dev.jahir/Frames.svg)](https://jitpack.io/#dev.jahir/Frames)
 
 Continue reading just in case bigger changes are required ;)
 
@@ -22,6 +20,9 @@ Continue reading just in case bigger changes are required ;)
 Whenever a new release is available **and** it requires extra changes for your setup, this is the section where they will be mentioned.
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
+
+#### v 2.0.0+:
+The dashboard was rewritten from scratch. Read the wiki for any changes.
 
 #### v 1.7.1:
 Add [this line](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/src/main/AndroidManifest.xml#L34) to the app's `AndroidManifest.xml`
