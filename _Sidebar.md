@@ -15,7 +15,7 @@ This list represents the step-to-step process to setup Kuper. It's organized so 
 9. [Setting `frames_setup.xml` up](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-frames_setup.xml)
 10. [Adding Zooper widgets](https://github.com/jahirfiquitiva/Kuper/wiki/Adding-Zooper-widgets)
 11. [Adding Kustom assets](https://github.com/jahirfiquitiva/Kuper/wiki/Adding-Kustom-assets)
-12. [Setting up Credits](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-your-project---credits_configs.xml)
+12. [Setting up Credits](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-your-project---about_setup.xml)
 13. [Optimize your wallpapers](https://github.com/jahirfiquitiva/Kuper/wiki/Optimize-your-wallpapers-for-faster-load)
 14. [Setting up the JSON file](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-your-json-file)
 15. [Setting up Muzei support](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-Muzei-support)
