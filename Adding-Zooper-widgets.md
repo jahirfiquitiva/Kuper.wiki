@@ -29,8 +29,8 @@ Go to your project's AndroidManifest.xml, and search for the lines:
 **Remove the comment marks to enable Zooper.**
 
 # Modifying Zooper pack info.
-Go to `res/values/kuper_configs.xml` and edit whatever you want.
-I think the comments and names make the things self-explanatory, so it will be easy to do by yourself. [This page](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-kuper_configs.xml) explains it in full details though.
+Go to `res/values/kuper_setup.xml` and edit whatever you want.
+I think the comments and names make the things self-explanatory, so it will be easy to do by yourself. [This page](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-kuper_setup.xml) explains it in full details though.
 
 # Important for paid apps
 Play encrypts paid apps, and that messes with the provider and Zooper.
