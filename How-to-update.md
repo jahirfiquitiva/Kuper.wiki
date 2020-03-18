@@ -1,15 +1,15 @@
 ## How to update?
 
-Updating is pretty easy. You just need to upgrade Frames library version.
+Updating is pretty easy. You just need to upgrade Kuper library version.
 
 To do it, go to the `buildSrc/src/main/java/Versions.kt` file.
 
 Then look for these lines:
 ```kotlin
-const val frames = "x.x.x"
+const val kuper = "x.x.x"
 ```
 
-Update the version code with the latest from [![JitPack](https://jitpack.io/v/dev.jahir/Frames.svg)](https://jitpack.io/#dev.jahir/Frames)
+Update the version code with the latest from [![JitPack](https://jitpack.io/v/dev.jahir/Kuper.svg)](https://jitpack.io/#dev.jahir/Kuper)
 
 Continue reading just in case bigger changes are required ;)
 
