@@ -25,7 +25,7 @@ This list represents the step-to-step process to setup Kuper. It's organized so 
 5. [Setting colors up](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-colors.xml)
 6. [Setting `MainActivity.kt` up](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-your---MainActivity.kt)
 7. [Setting `strings.xml` up](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-strings.xml)
-8. [Setting `kuper_configs.xml` up](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-kuper_configs.xml)
+8. [Setting `kuper_setup.xml` up](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-kuper_setup.xml)
 9. [Setting `frames_setup.xml` up](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-frames_setup.xml)
 10. [Adding Zooper widgets](https://github.com/jahirfiquitiva/Kuper/wiki/Adding-Zooper-widgets)
 11. [Adding Kustom assets](https://github.com/jahirfiquitiva/Kuper/wiki/Adding-Kustom-assets)
