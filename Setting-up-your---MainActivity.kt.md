@@ -2,12 +2,13 @@ After you have imported your project successfully, go to the java files and edit
 
 ## You will find these lines there:
 ```kotlin
-class MainActivity:KuperActivity() {
+
+class MainActivity : KuperActivity() {
     /**
      * These things here have the default values. You can delete the ones you don't want to change
      * and/or modify the ones you want to.
      */
-    override var donationsEnabled = true
+    override val billingEnabled = true
     
     override fun amazonInstallsEnabled():Boolean = false
     override fun checkLPF():Boolean = true
@@ -27,23 +28,16 @@ class MainActivity:KuperActivity() {
      */
     override fun getLicenseChecker():PiracyChecker? {
         destroyChecker() // Important
-        if (BuildConfig.DEBUG) return null
-        return super.getLicenseChecker()
-    }
-    
-    /**
-     * This is needed by the app. Do NOT edit it. Do NOT delete it.
-     */
-    override fun onCreate(savedInstanceState:Bundle?) = super.onCreate(savedInstanceState)
+        return if (BuildConfig.DEBUG) null else super.getLicenseChecker()
     }
 ````
 
 ## What does every line do?
 ```kotlin
-override var donationsEnabled = true
+override val billingEnabled = true
 ```
 If you plan to provide in-app purchases, keep this function unchanged, otherwise set it to `false`.
-If it is set to `true`, be sure that you [enable the required permission](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-AndroidManifest.xml#enabling-donations) in `AndroidManifest.xml`
+If it is set to `true`, be sure that you [enable the required permission](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-AndroidManifest.xml#enabling-donations) in `AndroidManifest.xml`
 
 Also, if you want to enable donations, you must add your license key too, otherwise they won't work.
 
@@ -71,9 +65,9 @@ If your app is going to be paid, you may want to enable the **License Checker**.
 Android Studio may wrongly import a `BuildConfig` class from Kuper's default package which will cause a Build Error.
 This bad import would look like this 
 ```kotlin
-import jahirfiquitiva.apps.kuper.sample.BuildConfig
+import dev.jahir.kuper.app.BuildConfig
 ```
-Where `apps` will have a red color. All you have to do to fix this error is change the line above to:
+Where it will have a red color. All you have to do to fix this error is change the line above to:
 ```kotlin
 import your.package.name.BuildConfig
 ```
