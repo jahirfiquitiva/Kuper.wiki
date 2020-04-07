@@ -21,7 +21,10 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
-#### v 2.0.0+:
+#### v 2.0.7:
+The `frames_setup.xml` file was split in 2 and the new `dashboard_setup.xml` has been created. Be sure to set them up.
+
+#### v 2.0.+:
 The dashboard was rewritten from scratch. Read the wiki for any changes.
 
 #### v 1.7.1:
