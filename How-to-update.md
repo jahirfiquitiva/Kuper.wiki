@@ -21,6 +21,9 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 2.0.8:
+Check the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/95ac34452e2c9f452d03c499224cd08a94d35642)
+
 #### v 2.0.7:
 The `frames_setup.xml` file was split in 2 and the new `dashboard_setup.xml` has been created. Be sure to set them up.
 
