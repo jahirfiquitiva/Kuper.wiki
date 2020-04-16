@@ -42,7 +42,7 @@
 
 ### Alternative keywords
 
-Frames allows you to use other keywords for common tags:
+Kuper allows you to use other keywords for common tags:
 
 |    **Tag**    |           **Possible keywords**               |
 |:-------------:|:---------------------------------------------:|
@@ -54,6 +54,6 @@ Frames allows you to use other keywords for common tags:
 
 ### Finishing setup
 
-When you have your JSON file ready. Upload it somewhere on the Internet and get its *raw* link. Then add it to [`frames_setup.xml`](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-frames_setup.xml)
+When you have your JSON file ready. Upload it somewhere on the Internet and get its *raw* link. Then add it to [`frames_setup.xml`](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-frames_setup.xml)
 
 And that's it! 😄 
