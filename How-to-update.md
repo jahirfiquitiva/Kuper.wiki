@@ -21,6 +21,9 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 2.1.3:
+If you want to customize your app even more that you already can, you might want to apply the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/f9818088816a33d620c00c9f9d86efc0ad88d227)
+
 #### v 2.0.8:
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/95ac34452e2c9f452d03c499224cd08a94d35642)
 
