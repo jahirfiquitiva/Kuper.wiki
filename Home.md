@@ -27,13 +27,14 @@ This list represents the step-to-step process to setup Kuper. It's organized so 
 7. [Setting `strings.xml` up](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-strings.xml)
 8. [Setting `kuper_setup.xml` up](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-kuper_setup.xml)
 9. [Setting `frames_setup.xml` up](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-frames_setup.xml)
-10. [Adding Zooper widgets](https://github.com/jahirfiquitiva/Kuper/wiki/Adding-Zooper-widgets)
-11. [Adding Kustom assets](https://github.com/jahirfiquitiva/Kuper/wiki/Adding-Kustom-assets)
-12. [Setting up Credits](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-your-project---about_setup.xml)
-13. [Optimize your wallpapers](https://github.com/jahirfiquitiva/Kuper/wiki/Optimize-your-wallpapers-for-faster-load)
-14. [Setting up the JSON file](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-your-json-file)
-15. [Enabling notifications](https://github.com/jahirfiquitiva/Kuper/wiki/Enabling-notifications)
-16. [Update your app's changelog](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-app's-changelog)
+10. [Setting custom styles](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-custom-styles)
+11. [Adding Zooper widgets](https://github.com/jahirfiquitiva/Kuper/wiki/Adding-Zooper-widgets)
+12. [Adding Kustom assets](https://github.com/jahirfiquitiva/Kuper/wiki/Adding-Kustom-assets)
+13. [Setting up Credits](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-your-project---about_setup.xml)
+14. [Optimize your wallpapers](https://github.com/jahirfiquitiva/Kuper/wiki/Optimize-your-wallpapers-for-faster-load)
+15. [Setting up the JSON file](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-your-json-file)
+16. [Enabling notifications](https://github.com/jahirfiquitiva/Kuper/wiki/Enabling-notifications)
+17. [Update your app's changelog](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-app's-changelog)
 
-17. Publish your app! 😃 
-18. [Update to latest version](https://github.com/jahirfiquitiva/Kuper/wiki/How-to-update)
+18. Publish your app! 😃 
+19. [Update to latest version](https://github.com/jahirfiquitiva/Kuper/wiki/How-to-update)
