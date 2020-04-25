@@ -21,6 +21,9 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 2.1.6:
+You can now change [snackbars](https://material.io/components/snackbars) colors. Be sure to set them up in [`colors.xml` file](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/src/main/res/values/colors.xml)
+
 #### v 2.1.3:
 If you want to customize your app even more that you already can, you might want to apply the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/f9818088816a33d620c00c9f9d86efc0ad88d227)
 
