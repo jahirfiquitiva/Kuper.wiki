@@ -21,6 +21,9 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 2.2.5:
+Check the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/e8ca979f42ea80b6909aeb7560b23d48c7c3be3d)
+
 #### v 2.2.4:
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/0a2222293b126acc84b7e7eb07a9bb398bea593d)
 
