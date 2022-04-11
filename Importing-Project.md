@@ -20,3 +20,6 @@
 - From expanded default package directory `dev/jahir/kuper/app` select all `*.kt` files and cut them (using ctrl+x).
 - Paste these files into your own package directory.
 - Delete default (now empty) package directory.
+
+> **Note**  
+> In case of issues, select _File_ → _Invalidate Caches_, check _Clear file system cache and local history_, and click _Invalidate and Restart_.
