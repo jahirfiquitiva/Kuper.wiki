@@ -21,97 +21,100 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
-#### v 2.3.8:
+#### v2.4.0
+Apply the changes from [this commit](https://github.com/jahirfiquitiva/Kuper/commit/ae03b764ca810ccc348da0358ca2d9343a5d7aa2).
+
+#### v2.3.8
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/c89da8b2e84ca83b27d748068cc40a9b77547a3c)
 
-#### v 2.3.6:
+#### v2.3.6
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/56476cd9f1869793e4683c7a2180f421331733e2)
 
-#### v 2.3.5:
+#### v2.3.5
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/97fc755ecc64785098d047979229a023e99a46dc)
 
-#### v 2.3.4:
+#### v2.3.4
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/7109cea3cc155c0da30e3cf8c2ce4dba7ae44156)
 
-#### v 2.3.3:
+#### v2.3.3
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/f7edff0d26af543acdce90bea89f358ef806de6b)
 
-#### v 2.3.2:
+#### v2.3.2
 Check the changes in [this comparison](https://github.com/jahirfiquitiva/Kuper/compare/d9c52bc8928840287a6ce3b215b4fd3c0c617b2e...9c8151139c0ab34966559d49bf05aa3c9921ecc1)
 
-#### v 2.2.8:
+#### v2.2.8
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/f3f2c8e2b31ebc8d3ec9f8a8691b3452db8353b5)
 
-#### v 2.2.5:
+#### v2.2.5
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/e8ca979f42ea80b6909aeb7560b23d48c7c3be3d)
 
-#### v 2.2.4:
+#### v2.2.4
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/0a2222293b126acc84b7e7eb07a9bb398bea593d)
 
-#### v 2.2.3:
+#### v2.2.3
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/cf669fef6345a541b15728bb8898a1f160a1a5db) and [this commit](https://github.com/jahirfiquitiva/Kuper/commit/bc06f9565210b9a9cfcd6a588012d117e4b34fd8)
 
-#### v 2.2.1:
+#### v2.2.1
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/4960649c47ae8810fccc15ee096e46785169e708) and [this commit](https://github.com/jahirfiquitiva/Kuper/commit/973fac3d93d78b24fc21dda14fba5330befc7016)
 
-#### v 2.1.6:
+#### v2.1.6
 You can now change [snackbars](https://material.io/components/snackbars) colors. Be sure to set them up in [`colors.xml` file](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/src/main/res/values/colors.xml)
 
-#### v 2.1.3:
+#### v2.1.3
 If you want to customize your app even more that you already can, you might want to apply the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/f9818088816a33d620c00c9f9d86efc0ad88d227)
 
-#### v 2.0.8:
+#### v2.0.8
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/95ac34452e2c9f452d03c499224cd08a94d35642)
 
-#### v 2.0.7:
+#### v2.0.7
 The `frames_setup.xml` file was split in 2 and the new `dashboard_setup.xml` has been created. Be sure to set them up.
 
-#### v 2.0.+:
+#### v2.0.0 and newer
 The dashboard was rewritten from scratch. Read the wiki for any changes.
 
-#### v 1.7.1:
+#### v1.7.1
 Add [this line](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/src/main/AndroidManifest.xml#L34) to the app's `AndroidManifest.xml`
 
-#### v 1.7.0:
+#### v1.7.0
 Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/cf33de8d8500e876727b0f5e3709d035be15cf1b)
 
-#### v 1.6.3:
+#### v1.6.3
 Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/f6f508974f4d89443dae7f86d9754d10b2c4a38e)
 
-#### v 1.6 and newer:
+#### v1.6 and newer
 Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/cec6049787769e855d7e5a1a093a6566432f13b2).
 
 Then delete the folder `.idea/libraries/` and all `build` folders, and then restart Android Studio using the `Invalidate Caches and Restart` option.
 
-#### v 1.4.9:
+#### v1.4.9
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/2132fd6c3b0129146c2e6662b92072dc190fd04a).
 
-#### v 1.4.6:
+#### v1.4.6
 Update the [`app/build.gradle`](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/build.gradle) and [`dependencies.gradle`](https://github.com/jahirfiquitiva/Kuper/blob/sample/dependencies.gradle) files.
 
-#### v 1.4.4:
+#### v1.4.4
 Update the [`app/build.gradle`](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/build.gradle) and [`dependencies.gradle`](https://github.com/jahirfiquitiva/Kuper/blob/sample/dependencies.gradle) files.
 
-#### v 1.4.2:
+#### v1.4.2
 Easy as doing the same changes in the files that this [commit](https://github.com/jahirfiquitiva/Kuper/commit/ffd1877c29697a4c6cb20f2c2eacae3c6dc2c2db) shows.
 
-#### v 1.3.8:
+#### v1.3.8
 Easy as doing the same changes in the files that this [commit](https://github.com/jahirfiquitiva/Kuper/commit/694da51c080262c1e9e534b9a295b6c278856afe) shows.
 
-#### v 1.3.6:
+#### v1.3.6
 Easy as doing the same changes in the files that this [commit](https://github.com/jahirfiquitiva/Kuper/commit/cea43ea8f922c34f27d17ba502c8e79e1adeeb90) shows.
 
-#### v 1.3.1 ~ 1.3.3:
+#### v1.3.1 to v1.3.3
 Easy as doing the same changes in the files that this [commit](https://github.com/jahirfiquitiva/Kuper/commit/495df2cad0c17debf4d33d5d884a0c211e60fe78) shows. Basically just some minor version updates.
 
-#### v 1.2.7:
+#### v1.2.7
 1. Update your build.gradle to match the new [`app/build.gradle` file](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/build.gradle)
 2. Update the proguard files:
     * [`proguard-android-optimize.txt`](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/proguard-android-optimize.txt)
     * [`proguard-rules.pro`](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/proguard-rules.pro)
 3. Changelog support has been added. Check how to set it up [here](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-app's-changelog).
 
-#### v 1.1.5:
+#### v1.1.5
 
 1. OneSignal plugin version is now explicitly defined due to some issues. Check the new `app/build.gradle` file [here](https://github.com/jahirfiquitiva/Kuper/blob/sample/app/build.gradle#L19).
 
@@ -125,16 +128,16 @@ Easy as doing the same changes in the files that this [commit](https://github.co
 <bool name="notifications_enabled_by_default">true</bool>
 ```
 
-#### v 1.1.0 and up:
+#### v1.1.0 and newer
 1. Many things in the project changed, but it's all for good. Please kindly [check my last commit](https://github.com/jahirfiquitiva/Kuper/commit/96e8cdfde809fc3795073eff8584f6c865fca741) and apply these changes to your project :)
 
 2. Firebase is *not* used for notifications anymore. Start using OneSignal which is easier to setup. [Tutorial available in wiki.](https://github.com/jahirfiquitiva/Kuper/wiki/Enabling-notifications)
 
-#### v 1.0.8
+#### v1.0.8
 
 Basically just do what I did in [this commit](https://github.com/jahirfiquitiva/Kuper/commit/b40e66dcbdd41f6871a128c4efade75f9498b657) 😅 
 
-#### v 1.0.6
+#### v1.0.6
 
 Update these files:
 - `app/build.gradle`
@@ -142,6 +145,6 @@ Update these files:
 
 Their content changed to fix some issues.
 
-#### v 1.0.4
+#### v1.0.4
 
 Some things changed in `AndroidManifest.xml`. Apply those changes in your projects too. Check what changed [here](https://github.com/jahirfiquitiva/Kuper/commit/2edaaeed8c9aaba7dc066878166ae4e43521d684)
