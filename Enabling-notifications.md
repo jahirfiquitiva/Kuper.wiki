@@ -1,5 +1,8 @@
 **This feature is completely optional. If you don't want to implement this, you can just ignore the content of this page.**
 
+> **Note**  
+> OneSignal collects some data, and this should be reflected in the “Data safety” section of your app’s Play Store listing. In the Play Console, declare that your app collects data of the “Device or other IDs” type. See [the OneSignal documentation](https://documentation.onesignal.com/docs/google-play-data-safety-requirements#type-purchase-history) and [the Play Console documentation](https://support.google.com/googleplay/android-developer/answer/10787469) for more information.
+
 ### Steps:
 1. Create an account on [OneSignal](https://onesignal.com/).
 2. Generate the required API keys following [this tutorial](https://documentation.onesignal.com/docs/generate-a-google-server-api-key).
