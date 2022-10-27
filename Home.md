@@ -38,3 +38,6 @@ This list represents the step-to-step process to setup Kuper. It's organized so 
 
 18. Publish your app! 😃 
 19. [Update to latest version](https://github.com/jahirfiquitiva/Kuper/wiki/How-to-update)
+
+## Still need help :question:
+Just join our Discord Server and make a post. We'll help you as soon as possible. [![Join chat on Discord](https://badgen.net/badge/discord/join%20chat/7289DA?icon=discord)](https://discord.gg/78h7xgj)
