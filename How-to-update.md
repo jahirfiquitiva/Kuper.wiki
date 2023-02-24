@@ -21,6 +21,11 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+
+### v2.4.2
+
+Apply the changes from [this commit](https://github.com/jahirfiquitiva/Kuper/commit/85f430c9be72f8f621315fff602918770e4a21e9)
+
 ### v2.4.1
 
 Apply the changes from [this commit](https://github.com/jahirfiquitiva/Kuper/commit/6f74e05217a8793bb1a4afb34b5679e826886ee4).
