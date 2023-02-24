@@ -21,6 +21,14 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+### v2.4.1
+
+Apply the changes from [this commit](https://github.com/jahirfiquitiva/Kuper/commit/6f74e05217a8793bb1a4afb34b5679e826886ee4).
+
+And make sure to update the Gradle configuration in Android Studio like this:
+
+<img width="512" src="https://user-images.githubusercontent.com/10360816/219970595-19f72a5d-8b5f-4c98-b7f6-502be994ca18.png" />
+
 #### v2.4.0
 Apply the changes from [this commit](https://github.com/jahirfiquitiva/Kuper/commit/ae03b764ca810ccc348da0358ca2d9343a5d7aa2).
 
