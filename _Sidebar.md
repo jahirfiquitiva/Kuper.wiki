@@ -18,7 +18,7 @@ This list represents the step-to-step process to setup Kuper. It's organized so 
 12. [Adding Kustom assets](https://github.com/jahirfiquitiva/Kuper/wiki/Adding-Kustom-assets)
 13. [Setting up Credits](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-your-project---about_setup.xml)
 14. [Optimize your wallpapers](https://github.com/jahirfiquitiva/Kuper/wiki/Optimize-your-wallpapers-for-faster-load)
-15. [Setting up the JSON file](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-your-json-file)
+15. [Setting up the wallpapers JSON file](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-your-wallpapers-json-file)
 16. [Enabling notifications](https://github.com/jahirfiquitiva/Kuper/wiki/Enabling-notifications)
 17. [Update your app's changelog](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-app's-changelog)
 18. Publish your app! 😃 
