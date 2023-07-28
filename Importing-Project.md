@@ -8,8 +8,8 @@
 
 **How to import Kuper project into Android Studio**
 - Download the project from Github Page by using `clone or download` button located under `code` tab. Or just click [this link](https://github.com/jahirfiquitiva/Kuper/archive/sample.zip)
-- Unzip the master project and put into desired directory.
-- Open Android Studio and open previously downloaded project using 'Open an existing Android Studio project' option.
+- Unzip the project file and put into desired directory.
+- Open Android Studio and open the project folder using 'Open an existing Android Studio project' option.
 
 ## Changing the app's package.
 
