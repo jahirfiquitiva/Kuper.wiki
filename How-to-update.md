@@ -14,7 +14,7 @@ Then look for these lines:
 const val kuper = "x.x.x"
 ```
 
-Update the version code with the latest from [![JitPack](https://jitpack.io/v/dev.jahir/Kuper.svg)](https://jitpack.io/#dev.jahir/Kuper)
+Update the version code with the latest, which currently is:  ![](https://img.shields.io/github/v/release/jahirfiquitiva/Kuper?label=%20)  (ignore the `v` character)
 
 #### Next
 
