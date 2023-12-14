@@ -23,6 +23,7 @@
 
 9. Go to this file: `app/src/main/kotlin/your/package/name/NotificationServiceExtension.kt` and remove the comment marks at lines `3` and `29`.
 10. Go to this file: `app/src/main/kotlin/your/package/name/MyApplication.kt` and remove the comment marks at lines `6`, `7`, `8`, `14` and `26`.
+10. Go to this file: `app/src/main/AndroidManifest.xml` and remove the comment marks at lines `114`, `115` and `118`.
 
 10. Clean and rebuild your project.
 
