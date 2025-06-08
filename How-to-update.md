@@ -48,6 +48,9 @@ If you still need help, you can always join the [discord server](https://discord
 
 ### Additional required changes:
 
+### v 2.5.4
+
+Apply the changes from [this commit](https://github.com/jahirfiquitiva/Kuper/commit/36d5f768023161b32073655646d844ab107fa77c)
 
 ### v 2.5.3
 
