@@ -1,20 +1,3 @@
-You will find the `AndroidManifest.xml` file under `app/src/main`. Here are the lines that you will need to edit:
+This page moved. 📦
 
-## Package Name
-
-```xml
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-          xmlns:tools="http://schemas.android.com/tools"
-          package="dev.jahir.kuper.app">
-````
-In `AndroidManifest.xml`, find the lines shown above. In the last line of this block, replace `dev.jahir.kuper.app` with your app's package name. This is crucial for everything to function properly.
-
-## Enabling donations
-In `AndroidManifest.xml` you can find these lines:
-```xml
-<!-- Permission required for donations -->
-<uses-permission android:name="com.android.vending.BILLING"/>
-```
-Be sure they are enabled if you plan on enabling donations to you. Otherwise, you are free to remove them.
-
-Additionally, if you plan on enabling donations. You must also add a license key, even if you don't enable license check, as that key works for both license check and in-app purchases (donations). Check how to do it [here](https://github.com/jahirfiquitiva/Kuper/wiki/Setting-up-your-project----MainActivity.kt#what-does-every-line-do).
+You can now find it in [Set Package Name](Set-Package-Name) and [Use Donations](Use-Donations).
